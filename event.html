@@ -1,0 +1,157 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Rendevous - Event Place</title>
+  </head>
+  <body class="bg-white font-[Montserrat] text-gray-800 h-screen w-screen">
+
+      <!-- Navbar -->
+      <nav class="w-full max-w-[82rem] px-4 py-4 bg-white rounded-[16px] mx-auto backdrop-blur-sm mt-[40px]">
+        <div class="flex items-center justify-between">
+          <div class="text-2xl font-bold text-[#432361]"><a href="index.html">Rendevous</a></div>
+            <div class="space-x-6">
+              <a href="#" class="text-[#783EAD] hover:text-gray-900 transition">Discover</a>
+              <a href="#" class="text-[#783EAD] hover:text-gray-900 transition">About us</a>
+              <a href="#" class="text-[#783EAD] hover:text-gray-900 transition">FAQs</a>
+              <a href="#" class="text-[#783EAD] hover:text-gray-900 transition">Contact us</a>
+            </div>
+            <div class="flex items-center space-x-4">
+              <button class="px-4 py-2 text-[#783EAD] hover:text-gray-900 transition">Log in</button>
+              <button class="px-4 py-2 bg-purple-700 text-white rounded-lg hover:bg-purple-800 transition">Sign up</button>
+            </div>
+      </nav>
+
+      <main>
+
+        <section class="bg-[url('./assets/sec-hero-img.jpg')] bg-cover bg-center h-[30rem] rounded-[10px] overflow-hidden max-w-[82rem] mt-6 mx-auto w-full"></section>
+        <!-- Event Info -->
+  <section class="max-w-[82rem] mx-auto py-8 grid md:grid-cols-3 gap-8">
+      
+          <!-- Left Column -->
+          <div class="col-span-2">
+            <h1 class="text-2xl font-bold mb-4 mt-[32px]">I said what I said Live Show</h1>
+
+            <!-- Event Meta -->
+            <div class="space-y-2 text-gray-600 text-base font-medium mt-[16px]">
+                <p class="flex items-center space-x-2">
+                  <span class="text-purple-600"><img src="./assets/Calendar.png" alt="Calendar"></span>
+                  <span>Sunday, October 3rd, 2023</span>
+                  <span class="mx-2">|</span>
+                  <span class="text-purple-600"><img src="./assets/Time.png" alt="clock icon"></span>
+                  <span>6PM</span>
+                </p>
+                <p class="flex items-center space-x-2">
+                  <span class="text-purple-600"><img src="./assets/Location.png" alt="location icon"></span>
+                  <span>Race Course, 8/9 Marina, Onikan, Lagos Island 102273, Lagos</span>
+                </p>
+                <p class="flex items-center space-x-2">
+                  <span class="text-[#783EAD]"><img src="./assets/User.png" alt="user icon"></span>
+                  <span>FK, Jollz</span>
+                </p>
+            </div>
+          </div>
+          <!-- Right Column -->
+          <div class="space-y-6 col-span-1 mt-20">
+            <!-- Contact Organizers -->
+            <div>
+              <h3 class="font-bold mb-3">Contact Organizers</h3>
+              <div class="flex space-x-4">
+                <a href="#"><img src="./assets/🦆 icon _circle email_.png" alt="email"></a>
+                <a href="#"><img src="./assets/🦆 icon _rounded twitterbird_.png" alt="twitter icon"></a>
+                <a href="#"><img src="./assets/instgram.png" alt="instagram icon"></a>
+              </div>
+            </div>
+            
+        </section>
+
+        <!-- Event Description -->
+         <section class="grid md:grid-cols-3 gap-8 max-w-[82rem] mx-auto py-8">
+          <div class="col-span-2">
+                <h2 class="text-xl font-bold mb-4">Event Description</h2>
+                <p class="text-gray-700 leading-relaxed">
+                  Join us for an unforgettable evening of comedy with the one and only FK! Known for his sharp wit and hilarious observations, FK is set to deliver a live show that will have you laughing from start to finish. Whether you're a long-time fan or new to his comedy, this event promises to be a night filled with laughter, fun, and unforgettable moments. Don't miss out on the chance to see FK live in action!
+                </p>
+
+
+                  <!-- Ticket Pricing -->
+                <div class="mt-8 max-w-[230px]">
+                  <h2 class="text-lg font-semibold mb-6">Tickets Pricing</h2>
+
+                  <div class="grid grid-cols-2 gap-12">
+                    <div>
+                      <p class="text-black text-[20px]">Single</p>
+                      <p class="text-[16px] font-bold text-[#783EAD]">NGN 5,000</p>
+                    </div>
+                    <div>
+                      <p class="text-black text-[20px]">Pair</p>
+                      <p class="text-[16px] font-bold text-[#783EAD]">NGN 9,000</p>
+                    </div>
+                  </div>
+                  <button class="mt-12 bg-purple-600 text-white py-3 px-12 rounded-lg hover:bg-purple-700 transition">Buy now</button>
+                </div>
+          </div>
+
+
+          </div>
+
+          <!-- Directions -->
+          <div class="col-span-1">
+           <h3 class="font-semibold mb-3">Directions</h3>
+          <iframe class="w-full h-[28.25rem] rounded-lg shadow" src="https://maps.google.com/maps?q=lagos&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+      
+    </div>
+
+    </div>
+     </section>
+      </main>
+
+       <!-- Footer -->
+        <footer class="bg-purple-900 text-white px-6 py-20 mt-12">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-[8]">
+        <div>
+            <div>
+            <h3 class="text-2xl font-bold">rendezvous</h3>
+            <p class="mt-2 text-sm w-[332px]">Your Personal Event Sherpa: Curating Awesome, One Click at a Time.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-3 gap-8">
+                <div>
+                    <h4 class="font-semibold mb-2">Feature</h4>
+                    <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:underline">Events discovery</a></li>
+                    <li><a href="#" class="hover:underline">Ticketing</a></li>
+                    </ul>
+                </div>
+            <div>
+                <h4 class="font-semibold mb-2">Company</h4>
+                <ul class="space-y-2 text-sm">
+                <li><a href="#" class="hover:underline">About us</a></li>
+                <li><a href="#" class="hover:underline">FAQs</a></li>
+                <li><a href="#" class="hover:underline">Careers</a></li>
+                <li><a href="#" class="hover:underline">Support</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-2">Contact us</h4>
+                <ul class="text-sm space-y-2">
+                <li><a href="mailto:info@events.com" class="hover:underline">info@events.com</a></li>
+                <li>+234 701 345 6789</li>
+                <li>Race Course, 8/9 Marina, Onikan, Lagos Island 102273, Lagos</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  </footer>
+
+
+
+
+
+</body>
+</html>
